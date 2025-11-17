@@ -1,4 +1,4 @@
-# ⚡ Newton AI — RAG-Powered Question Answering (FastAPI + LangChain + Ollama + React)
+#  Newton AI — RAG-Powered Question Answering (FastAPI + LangChain + Ollama + React)
 
 **"I do not know what I may appear to the world…" — Sir Isaac Newton**  
 Now reborn as an AI who answers questions in glorious **17th-century English**, armed with modern RAG intelligence.
@@ -9,22 +9,22 @@ Works flawlessly as of **November 2025** ✔
 
 ---
 
-# ✨ Features
+# Features
 
-- 🎩 **Newton persona** — arrogant, wise, Early Modern English
-- 🧠 **RAG** with custom documents (PDF/TXT)
-- ⚡ **FastAPI** backend with async & caching
-- 🧩 **LangChain** for prompt templates + retrievers
-- 🧬 **Ollama** running locally (LLM + embeddings)
-- 💾 **ChromaDB** for persistent vector search
-- 🖥 **React + Vite** frontend chat UI
-- 🚀 **100% local & private** (no API keys needed)
-- 🗃 Redis or in-memory LRU caching
-- 🧱 Clean modular architecture (production-ready)
+- 1) **Newton persona** — arrogant, wise, Early Modern English
+- 2) **RAG** with custom documents (PDF/TXT)
+- 3) **FastAPI** backend with async & caching
+- 4) **LangChain** for prompt templates + retrievers
+- 5) **Ollama** running locally (LLM + embeddings)
+- 6) **ChromaDB** for persistent vector search
+- 7) **React + Vite** frontend chat UI
+- 8) **100% local & private** (no API keys needed)
+- 9)  Redis or in-memory LRU caching
+- 10) Clean modular architecture (production-ready)
 
 ---
 
-# 🧰 Tech Stack (Verified Working Versions — Nov 2025)
+# Tech Stack (Verified Working Versions — Nov 2025)
 
 | Layer           | Technology                     |
 |-----------------|--------------------------------|
@@ -39,7 +39,7 @@ Works flawlessly as of **November 2025** ✔
 
 ---
 
-# 🚀 Quick Start Guide (Guaranteed Working)
+# Quick Start Guide (Guaranteed Working)
 
 ## 1️⃣ Clone Repository
 ```bash
@@ -141,7 +141,7 @@ APP_PORT=8000
 
 ---
 
-# 💬 Example Newton Questions
+#  Example Newton Questions
 
 - “What is gravity, good sir?”
 - “Explain thy laws of motion.”
@@ -193,4 +193,4 @@ AI Engineer & Innovator.
 
 ---
 
-⭐ **If you like this project, consider starring the repo!**
+**If you like this project, consider starring the repo!**
