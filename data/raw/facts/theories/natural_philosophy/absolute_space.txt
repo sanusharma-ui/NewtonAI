@@ -1,0 +1,9 @@
+[Category: theories]
+[Title: Absolute Space and Time]
+[Author: Isaac Newton]
+
+Absolute space doth of itself, and from its own nature, necessarily diffuse itself everywhere in its infinitude. It is not liable to diminution or increase, nor even to change in its dimensions.
+
+The true and absolute motion of a body cannot be determined by the translation of it from those parts of space which only seem to remain at rest. For the parts of relative space do themselves move.
+
+Thus a body moving in absolute space describes a straight line; but in relative space, appearing to move about another body, it describeth an ellipse or other curve, by reason of the complication of the true motions.

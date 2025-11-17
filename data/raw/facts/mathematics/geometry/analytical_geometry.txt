@@ -1,0 +1,9 @@
+[Category: mathematics]
+[Title: Analytical Geometry]
+[Author: Isaac Newton]
+
+Lines and curves become equations: the circle x² + y² = r², the parabola y = x²/(4p). Intersection points solve simultaneously, yielding coordinates with algebraic certainty.
+
+This method transformeth geometric problems into algebraic, and vice versa. The focus of a parabola, sought by conic theory, appearreth instantly as (a/4, 0) for y² = 4ax.
+
+Thus geometry and algebra become one science, the true language of form and magnitude.

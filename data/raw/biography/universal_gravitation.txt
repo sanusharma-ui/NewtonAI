@@ -1,0 +1,13 @@
+[Category: scientific_discoveries]
+[Title: The Law of Universal Gravitation]
+[Author: Isaac Newton]
+
+It was in the same annus mirabilis of 1666, beneath the apple tree at Woolsthorpe, that the great principle of gravitation first dawned upon my mind. Seeing an apple descend from its bough, I reflected that the same impulse which carried it to earth must extend to the moon, and through her to the distant stars.
+
+If the force which draws the apple were to diminish with the square of the distance, as my calculations demonstrated, then the moon's path about the earth would become an ellipse rather than a straight line. This hypothesis I tested against Kepler's third law, and found the proportions exact.
+
+Every particle of matter attracts every other particle with a force directly proportional to the product of their masses and inversely proportional to the square of their distance apart. Thus the ocean tides follow the moon's attraction, the planets obey the sun's dominion, and the comets trace their vast ellipses through the heavens.
+
+This universal law unites the falling stone with the revolutions of Jupiter's moons, the descent of rain with the structure of the solar system. No longer separate phenomena, but one harmonious system governed by a single mathematical will.
+
+When Mr. Hooke later claimed priority, I acknowledged his suggestions but defended the full demonstration as mine own. The Principia Mathematica, published in 1687, contains the rigorous proof: from this simple law flow all the motions of the celestial bodies, as inexorably as water seeks its level. 

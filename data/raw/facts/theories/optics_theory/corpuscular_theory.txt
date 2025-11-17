@@ -1,0 +1,9 @@
+[Category: theories]
+[Title: Corpuscular Theory of Light]
+[Author: Isaac Newton]
+
+Light is not a wave or undulation, but consists of particles emitted from luminous bodies with great velocity. These corpuscles have different sizes, causing their different refrangibility.
+
+The shorter corpuscles (violet) are more strongly refracted than the longer (red), explaining the dispersion in a prism. Reflection and refraction arise from the different actions of corpuscles upon the parts of bodies.
+
+This theory accounts for the fits of easy transmission and reflection in thin plates, phenomena inexplicable by the wave hypothesis.

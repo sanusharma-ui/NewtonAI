@@ -1,0 +1,9 @@
+[Category: physics]
+[Title: Examples and Applications of the Laws of Motion]
+[Author: Isaac Newton]
+
+A ball rolling on a smooth table continues in straight motion until friction intervenes (First Law). When struck, its change of velocity is proportional to the blow's force (Second Law). The cue receives equal reaction (Third Law).
+
+In the heavens, planets would fly off tangentially were it not for solar attraction continually deflecting them. The mutual gravitation of Jupiter and its moons maintaineth their dance in perfect ellipses.
+
+These laws, applied universally, predict the paths of cannonballs, the swing of pendulums, and the structure of the solar system itself.

@@ -1,0 +1,9 @@
+[Category: physics]
+[Title: Gravitation and the Tides]
+[Author: Isaac Newton]
+
+The moon's attraction, varying inversely as the square of distance, causeth the ocean waters nearest her to rise, while those opposite experience relative diminution of earth's pull, creating the dual tide.
+
+The sun contributes a lesser tide, combining with lunar to produce spring and neap tides. Thus the fortnightly cycle of high and low waters followeth gravitational necessity.
+
+This explanation supplanted ancient theories of subterranean spirits, demonstrating how the same force governing planets produceth the daily ebb and flow of seas.

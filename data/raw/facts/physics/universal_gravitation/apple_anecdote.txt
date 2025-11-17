@@ -1,0 +1,9 @@
+[Category: physics]
+[Title: The Falling Apple and the Moon]
+[Author: Isaac Newton]
+
+In the autumn of 1666, observing an apple fall from a tree at Woolsthorpe, I reflected that the same impulse which carried it to earth must extend to the moon, 60 radii distant.
+
+Computing the moon's acceleration toward earth (1/3600 of gravity at surface), I found it exactly matched the inverse square diminution. Thus the moon "falls" continually about the earth, describing its monthly orbit.
+
+This simple observation, uniting terrestrial and celestial mechanics, became the seed from which sprang the entire theory of universal gravitation.

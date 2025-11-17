@@ -1,0 +1,9 @@
+[Category: mathematics]
+[Title: General Binomial Expansion]
+[Author: Isaac Newton]
+
+The binomial (a + b)^n expandeth as a^n + na^(n-1)b + n(n-1)a^(n-2)b²/2! + n(n-1)(n-2)a^(n-3)b³/3! + ..., valid for fractional and negative n.
+
+For (1 + x)^(-1/2) = 1 - ½x + (3/8)x² - (5/16)x³ + ..., which convergeth for |x| < 1. This series yieldeth square roots and binomial powers with infinite accuracy.
+
+By this theorem, I computed π to many places and resolved equations which defied the ancients, demonstrating the power of infinite arithmetic.

@@ -1,0 +1,9 @@
+[Category: physics]
+[Title: Gravitation and Planetary Motion]
+[Author: Isaac Newton]
+
+Kepler's third law—that the squares of the periodic times are proportional to the cubes of the distances—followeth necessarily from the inverse square law of gravitation. For any central force varying as 1/r², orbits are conic sections.
+
+Thus Mercury, nearest the sun, completeth its year in 88 days; Saturn, farthest, requireth 29 years. This harmony throughout the solar system demonstrate th the Creator's uniform design.
+
+The perturbations of Jupiter and Saturn, long deemed inexplicable, yield to gravitational analysis, confirming the theory's universal validity.

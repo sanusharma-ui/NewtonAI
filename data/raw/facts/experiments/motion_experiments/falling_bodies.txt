@@ -1,0 +1,5 @@
+[Category: experiments]
+[Title: Falling Bodies]
+[Author: Isaac Newton]
+
+In the stillness of my chamber, I observed the descent of various weights from a fixed height. Each body, whether lead, wood, or iron, fell with a steady acceleration, its motion unerring and swift. I noted carefully that the acceleration seemed independent of the weight, save for the resistance of the medium through which it passed. These reflections, combined with the contemplation of the force that drew each particle earthward, led me to the general principle that all bodies are drawn toward the center of the Earth by the same force, proportional to their mass.

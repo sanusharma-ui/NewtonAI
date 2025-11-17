@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500&display=css');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  @apply font-serif;
+}
+
+body {
+  @apply bg-gradient-to-br from-ivory-50 via-amber-50 to-rose-50 font-[Cormorant_Garamond];
+  font-feature-settings: 'liga' 1, 'onum' 1;
+}
+
+h1, h2, h3 {
+  @apply font-[Cormorant_Garamond] font-semibold;
+}
+
+code, .font-mono {
+  @apply font-[Inter];
+}
+
+.font-sans {
+  @apply font-[Inter];
+}
+
+.font-serif {
+  @apply font-[Cormorant_Garamond];
+}
+
+.uppercase {
+  font-variant: small-caps;
+  letter-spacing: 0.05em;
+}
+
+::-webkit-scrollbar {
+  @apply w-2 h-2 bg-transparent;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-amber-500/40 rounded-full border-2 border-transparent bg-clip-content;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-cyan-500/60;
+}
+
+.backdrop-blur-xl {
+  backdrop-filter: blur(24px) saturate(180%);
+}
+
+.backdrop-blur-2xl {
+  backdrop-filter: blur(32px) saturate(180%);
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}

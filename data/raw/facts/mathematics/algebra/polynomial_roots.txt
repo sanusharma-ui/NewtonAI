@@ -1,0 +1,9 @@
+[Category: mathematics]
+[Title: Extraction of Polynomial Roots]
+[Author: Isaac Newton]
+
+A polynomial x⁴ - 10x³ + 35x² - 50x + 24 = 0 factoriseth as (x-1)(x-2)(x-3)(x-4) by systematic trial of possible rational roots. For irrational roots, fluxional methods prevail.
+
+The discriminant revealeth the nature of roots: real or imaginary, repeated or distinct. By these rules, I resolved the equations of planetary motion and orbital perturbations.
+
+Algebra thus becomes the true logic of quantity, reducing multiplicity to unity through methodical analysis.

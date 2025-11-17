@@ -1,0 +1,9 @@
+[Category: mathematics]
+[Title: Properties of Conic Sections]
+[Author: Isaac Newton]
+
+The ellipse, parabola, and hyperbola are sections of a cone by planes at different angles. Their foci and directrices govern reflection properties essential to optics and astronomy.
+
+For an ellipse with semi-major axis a and eccentricity e, the latus rectum is 2b²/a where b² = a²(1-e²). These relations yield the orbits of planets and comets.
+
+By analytical geometry, I united the synthetic methods of Apollonius with algebraic precision, resolving all problems of conic loci.

@@ -1,0 +1,9 @@
+[Category: mathematics]
+[Title: Methods of Solving Equations]
+[Author: Isaac Newton]
+
+For equations of the third degree, I extract roots by successive approximation: let x₀ be a first guess, x₁ = x₀ - f(x₀)/f'(x₀), continuing until convergence.
+
+This method, applied to x³ - 2x - 5 = 0, yieldeth x ≈ 2.094 in few iterations, surpassing Horner's synthetic division. For higher degrees, fluxions provide the general approach.
+
+Thus algebraic equations, however complex, submit to systematic resolution, opening the door to the exact solution of all polynomial problems.

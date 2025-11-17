@@ -1,0 +1,5 @@
+[Category: experiments]
+[Title: Shadow Experiments]
+[Author: Isaac Newton]
+
+In a darkened room, I placed objects before a light source and observed the shadows cast upon a surface. By altering the shapes and distances, I discerned the patterns of light and darkness, noting the sharpness of edges and the gradation of penumbra. These observations confirmed that light travels in straight lines and may be obstructed, creating regions of shadow. Such experiments, though simple, elucidate fundamental properties of light and its interaction with matter.

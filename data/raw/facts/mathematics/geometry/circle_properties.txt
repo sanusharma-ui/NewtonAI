@@ -1,0 +1,9 @@
+[Category: mathematics]
+[Title: Properties and Calculations of Circles]
+[Author: Isaac Newton]
+
+The circle, noblest of curves, hath circumference 2πr and area πr², where π = 3.14159... computed by infinite series to many places. The chord subtending angle θ hath length 2r sin(θ/2).
+
+By fluxions, I rectified the circle exactly through arcsin series. Inscription and circumscription yield bounds: Archimedes' 3+10/71 < π < 3+1/7 improved by polygonal approximation.
+
+These properties govern the heavenly spheres and terrestrial wheels, manifesting divine proportion throughout creation.

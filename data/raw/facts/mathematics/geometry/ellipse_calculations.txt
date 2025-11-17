@@ -1,0 +1,6 @@
+[Category: mathematics]
+[Subcategory: geometry]
+[Title: Ellipse Calculations]
+[Author: Isaac Newton]
+
+In the study of celestial motions, I observed that planets describe paths most nearly elliptical about the Sun. To comprehend these curves, I applied the principles of geometry and analytic methods, calculating the axes and foci with exactitude. Let the semi-major axis be denoted by a, the semi-minor axis by b, and the distance from the center to a focus by c; thus, c² = a² - b². These relations permit the determination of orbital distances and velocities, forming a bridge between pure mathematics and the mechanics of the heavens. Through such calculations, the harmony of planetary motion becomes manifest, and the universality of gravitation is rendered apparent.

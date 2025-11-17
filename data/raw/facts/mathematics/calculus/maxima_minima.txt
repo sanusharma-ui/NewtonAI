@@ -1,0 +1,9 @@
+[Category: mathematics]
+[Title: Maxima and Minima by Fluxions]
+[Author: Isaac Newton]
+
+A quantity is at its maximum or minimum when its fluxion vanishes. For y = x³ - 3x, ẏ = 3x² - 3 = 0 when x = ±1. The second fluxion ÿ = 6x distinguisheth maximum (x = -1) from minimum (x = 1).
+
+This rule resolveth the problem of strongest columns, shortest paths, and greatest velocity in descent. The brachistochrone, sought by many geometers, yieldeth instantly to fluxional analysis.
+
+Thus nature's optima, ordained by divine wisdom, are discovered by the simple vanishing of fluxions, revealing the economy of creation.

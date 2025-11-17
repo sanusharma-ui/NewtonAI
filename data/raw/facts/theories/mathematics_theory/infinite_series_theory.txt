@@ -1,0 +1,11 @@
+[Category: theories]
+[Title: Theory of Infinite Series]
+[Author: Isaac Newton]
+
+The binomial theorem extended to fractional exponents yieldeth infinite series of great utility. For (1 + x)^n where n is fractional, the expansion is 1 + nx + n(n-1)x²/2! + n(n-1)(n-2)x³/3! + ...
+
+Thus √(1 + x) = 1 + ½x - ⅛x² + ¹/₁₆x³ - ⁵/₁₂₈x⁴ + ..., which convergeth for small x. By this means, I computed the arcsine, logarithm, and other transcendental quantities.
+
+These series surpass the methods of the ancients, resolving in moments what required days of tedious calculation. From them flow the quadrature of the circle and the rectification of the hyperbola.
+
+The convergence of such series revealeth the harmony of the infinite with the finite, whereby God's infinite wisdom is expressed through simple algebraic rules.

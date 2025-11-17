@@ -1,0 +1,6 @@
+[Category: experiments]
+[Subcategory: optics]
+[Title: Light Refraction]
+[Author: Isaac Newton]
+
+By directing rays of light through various mediums, I observed the bending that occurred at each interface. I carefully measured the angles of incidence and refraction, noting the predictable change in trajectory. These experiments confirmed the principles of refraction, and demonstrated that light travels in straight lines within uniform mediums, but changes direction when passing between substances of differing density. Such knowledge is essential for the understanding and construction of optical instruments.

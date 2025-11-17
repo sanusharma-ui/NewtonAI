@@ -1,0 +1,9 @@
+[Category: mathematics]
+[Title: Fractional Exponents by Series]
+[Author: Isaac Newton]
+
+For (1 + x)^(1/3) = 1 + (1/3)x - (1/9)x² + (5/81)x³ - ..., cube roots are extracted instantaneously. Similarly, (1 + x)^(3/2) yieldeth areas and volumes of conic sections.
+
+These expansions resolve the duplication of the cube and trisection of angles, problems deemed impossible by the ancients. The general term n(n-1)...(n-k+1)/k! provideth the universal rule.
+
+By this method, the solid angle of a cone and the surface of a sphere become tractable, revealing the hidden harmonies of geometry.

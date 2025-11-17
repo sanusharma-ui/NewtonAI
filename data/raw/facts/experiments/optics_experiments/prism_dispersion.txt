@@ -1,0 +1,5 @@
+[Category: experiments]
+[Title: Prism Dispersion]
+[Author: Isaac Newton]
+
+I directed a beam of sunlight through a glass prism and observed the emergence of a spectrum of colors upon the opposite wall. Each hue, distinct and brilliant, spread from violet to red, revealing the hidden composition of white light. I documented carefully the angles and sequences, and deduced that light itself consists of particles of various refrangibilities, each bent differently by the prism. Such knowledge illuminated the nature of colors and guided further inquiry into the properties of light.

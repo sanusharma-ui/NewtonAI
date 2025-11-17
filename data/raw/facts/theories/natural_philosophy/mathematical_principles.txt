@@ -1,0 +1,9 @@
+[Category: theories]
+[Title: The Mathematical Principles]
+[Author: Isaac Newton]
+
+In this philosophy particular propositions are inferred from the phenomena, and afterwards rendered general by induction. Thus from the falling apple to the moon's orbit, one principle governs all.
+
+Hypotheses have no place in experimental philosophy. To us it is enough that gravity really exists, and acts according to the laws we have explained, without inquiring whether it be innate or impressed.
+
+The main business of natural philosophy is to argue from phenomena without feigning hypotheses, and to deduce causes from effects, till we come to the very first cause, which certainly is not mechanical.

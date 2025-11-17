@@ -1,0 +1,5 @@
+[Category: experiments]
+[Title: Inclined Plane Experiments]
+[Author: Isaac Newton]
+
+To discern the true nature of accelerated motion, I employed inclined planes, wherein a ball would roll down a slope. By diminishing the steepness, I could observe the motion slowed, and yet the uniformity of acceleration remained apparent. I measured the distance traversed and the time elapsed, recording carefully each result. Through these observations, I confirmed that the force acting upon the body along the plane is proportional to the acceleration it experiences, a principle which underlies all motion in the natural world.

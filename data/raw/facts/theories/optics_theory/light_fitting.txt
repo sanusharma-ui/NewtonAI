@@ -1,0 +1,9 @@
+[Category: theories]
+[Title: Fits of Easy Transmission]
+[Author: Isaac Newton]
+
+The rays of light, when they pass through refracting surfaces, acquire certain dispositions or fits, some of easy transmission and some of easy reflection.
+
+These fits succeed each other at equal intervals in each ray, causing the colours in thin plates and bubbles. The thickness of the plate determines which fit predominates.
+
+This hypothesis explaineth the dark lines in the spectrum, the colours of natural bodies, and the phenomena of Newton's rings with perfect accuracy.

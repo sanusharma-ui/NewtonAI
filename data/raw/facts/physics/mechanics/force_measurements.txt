@@ -1,0 +1,6 @@
+[Category: experiments]
+[Subcategory: mechanics]
+[Title: Force Measurements]
+[Author: Isaac Newton]
+
+To quantify the forces acting upon various bodies, I employed calibrated weights and pulleys. Each force was measured against its resultant acceleration, and meticulous records were kept. Through these observations, I confirmed that force is directly proportional to acceleration and mass, a principle forming the foundation of dynamics. These experiments elucidate the relationship between cause and effect in motion, revealing the predictable and universal laws that govern all moving matter.

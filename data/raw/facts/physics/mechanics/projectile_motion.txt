@@ -1,0 +1,6 @@
+[Category: experiments]
+[Subcategory: mechanics]
+[Title: Projectile Motion]
+[Author: Isaac Newton]
+
+In examining the path of projectiles, I considered the action of gravity and the initial velocity imparted upon the body. I observed the parabolic trajectories traced upon the ground and calculated the horizontal and vertical components of motion. These studies revealed that the curvature of the path depends upon the uniform acceleration due to gravity and the independent horizontal motion, confirming the principles of motion in two dimensions. Such experiments enable the prediction of range, height, and duration of projectiles with remarkable precision.

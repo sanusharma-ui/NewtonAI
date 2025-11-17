@@ -1,0 +1,9 @@
+[Category: theories]
+[Title: Predictions of Comets]
+[Author: Isaac Newton]
+
+Comets are celestial bodies subject to the same laws as planets, moving in very eccentric ellipses about the sun. Their tails arise from the repulsion of the sun's rays upon their volatile particles.
+
+By the inverse square law, I have computed the return of the comet of 1682, predicting its perihelion for the year 1758. This shall confirm the theory when future astronomers observe it.
+
+Thus what were deemed erratic wanderers are revealed as obedient members of the solar system, tracing paths foretold by mathematical certainty.

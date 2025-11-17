@@ -1,0 +1,6 @@
+[Category: experiments]
+[Subcategory: mechanics]
+[Title: Pendulum Experiments]
+[Author: Isaac Newton]
+
+In my quiet study, I suspended a weight by a string, creating a pendulum. I observed its oscillations, counting the time of each swing with the utmost care. I discovered that the period of the pendulum is independent of the amplitude, provided the swings remain small, and depends solely upon the length of the string and the force of gravity. These findings, I noted, may be employed to measure time with great regularity, a simple yet profound testament to the predictable laws of motion.

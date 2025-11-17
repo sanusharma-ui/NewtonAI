@@ -1,0 +1,9 @@
+[Category: mathematics]
+[Title: Infinite Series from Binomial Theorem]
+[Author: Isaac Newton]
+
+From (1 - x)^(-1) = 1 + x + x² + x³ + ..., the harmonic series ariseth. For arcsin(x) = x + (1/2)x³/3 + (1·3/2·4)x⁵/5 + ..., the binomial yieldeth trigonometric functions.
+
+These series surpass interpolation tables, providing exact values for logarithms, sines, and cosines. The convergence dependeth on the radius, beyond which the terms increase.
+
+Thus infinite series, properly managed, become instruments of exact computation, far exceeding the precision of decimal arithmetic.

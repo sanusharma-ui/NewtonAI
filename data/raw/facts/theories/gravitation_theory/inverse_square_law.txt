@@ -1,0 +1,9 @@
+[Category: theories]
+[Title: The Inverse Square Law]
+[Author: Isaac Newton]
+
+Every particle of matter attracts every other with a force proportional to the product of their masses and inversely as the square of their distance. This law I deduced from Kepler's third rule and confirmed by computation.
+
+If the force decrease not exactly as the inverse square of the distance, the orbits would not be ellipses. But since they are ellipses, the law must be inverse square.
+
+From this principle flow the tides, the figure of the earth, the precession of equinoxes, and the motions of comets through the heavens in exact conformity with observation.

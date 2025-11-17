@@ -1,0 +1,11 @@
+[Category: theories]
+[Title: Mathematical Principles of Natural Philosophy]
+[Author: Isaac Newton]
+
+The motions of natural bodies are not determined by absolute forces, but by the mutual attractions between particles of matter. From these simple principles, all the phenomena of the heavens and earth do flow.
+
+Absolute space, remaining always similar and immovable, provides the true measure of motion. Relative motion, though useful for practice, leads often to error in philosophical contemplation.
+
+By mathematical reasoning alone, without hypotheses or occult qualities, I have demonstrated the elliptic orbits of planets, the precession of equinoxes, and the figure of the earth itself.
+
+This method, which I call analysis, hath revealed the mind of God expressed in the language of geometry, accessible to human understanding through diligent study.

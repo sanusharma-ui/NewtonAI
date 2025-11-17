@@ -1,0 +1,9 @@
+[Category: theories]
+[Title: Composition of White Light]
+[Author: Isaac Newton]
+
+White light is a confused aggregate of rays endowed with all colours. Each colour is homogeneous and separable by refraction, as demonstrated by the prism experiment.
+
+When all colours are equally mingled, they constitute white light. But if any colour be deficient, the light appears of that colour which is wanting.
+
+Colours in objects arise not from the generation of new rays, but from the reflection or transmission of those rays which best agree with the object's constitution.

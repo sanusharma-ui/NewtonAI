@@ -1,0 +1,6 @@
+[Category: experiments]
+[Subcategory: optics]
+[Title: Telescope Design]
+[Author: Isaac Newton]
+
+To overcome the chromatic aberration present in refracting telescopes, I devised a reflecting telescope using a concave mirror to gather and focus light. By careful calculation and polishing of the mirror’s surface, I achieved a clear image, free from the dispersion of colors inherent to glass lenses. This design improved observational precision and expanded the capacity of astronomers to study distant celestial bodies, marrying theoretical understanding with practical application.

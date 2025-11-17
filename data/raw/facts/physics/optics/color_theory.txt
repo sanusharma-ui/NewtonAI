@@ -1,0 +1,6 @@
+[Category: theories]
+[Subcategory: optics_theory]
+[Title: Theory of Colors]
+[Author: Isaac Newton]
+
+Through my experiments with prisms, I deduced that colors are inherent properties of light, rather than modifications imposed by the medium. Red, orange, yellow, green, blue, indigo, and violet form a continuous spectrum, each with distinct refrangibility. This theory of colors allows the prediction of phenomena such as rainbows, diffraction, and dispersion, uniting observation with principle and providing a foundation for modern optical science.

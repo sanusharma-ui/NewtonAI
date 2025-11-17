@@ -1,0 +1,9 @@
+[Category: physics]
+[Title: The Third Law of Motion - Action and Reaction]
+[Author: Isaac Newton]
+
+To every action there is always opposed an equal reaction: or the mutual actions of two bodies upon each other are always equal, and directed to contrary parts.
+
+When a horse pulls a cart, the cart pulls the horse with equal force backwards. The earth attracts the apple, and the apple attracts the earth with equal might, though the earth's mass renders its motion imperceptible.
+
+This law explaineth the recoil of firearms, the propulsion of ships by oars, and the equilibrium of bodies in contact, establishing the universal reciprocity of mechanical influence.

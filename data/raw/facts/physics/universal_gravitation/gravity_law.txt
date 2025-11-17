@@ -1,0 +1,9 @@
+[Category: physics]
+[Title: The Universal Law of Gravitation]
+[Author: Isaac Newton]
+
+Every particle of matter in the universe attracts every other particle with a force which is directly proportional to the product of their masses and inversely proportional to the square of the distance between their centres.
+
+This principle unites the falling apple with the orbit of the moon. The same force that draws the stone to earth governs the revolutions of the planets about the sun, and the comets in their vast ellipses.
+
+From this simple law flow all the celestial harmonies: the tides obey the moon's attraction, Jupiter's satellites describe perfect ellipses, and the precession of the equinoxes finds its true cause.

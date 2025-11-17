@@ -1,0 +1,9 @@
+[Category: mathematics]
+[Title: Quadrature of Areas by Fluxions]
+[Author: Isaac Newton]
+
+The area under the curve y = x² from x = 0 to x = a is found by ∫x² dx = x³/3. Thus at x = a, the area is a³/3, a result obtained instantaneously where the ancients laboured with exhaustion.
+
+For y = 1/x, the fluent is ln x; for y = √x, it is (2/3)x^(3/2). These summations, called integration, resolve all problems of content and capacity.
+
+By this means I computed the area of the lunar orbit and the solid of revolution formed by planetary paths, demonstrating the power of fluxional arithmetic.

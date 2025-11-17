@@ -1,0 +1,6 @@
+[Category: experiments]
+[Subcategory: mechanics]
+[Title: Collision Dynamics]
+[Author: Isaac Newton]
+
+I examined the effects of bodies colliding, both elastically and inelastically, using spheres of varying masses. The velocity before and after impact was measured with care, noting the transfer of momentum and energy. I observed that in an isolated system, the total momentum remains constant, while energy may be partially transformed in inelastic collisions. These experiments demonstrate the conservation principles at play and provide insight into the predictable behavior of interacting bodies.

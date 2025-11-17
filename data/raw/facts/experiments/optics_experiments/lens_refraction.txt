@@ -1,0 +1,5 @@
+[Category: experiments]
+[Title: Lens Refraction]
+[Author: Isaac Newton]
+
+By passing light through a glass lens, I observed the bending of rays, noting how their paths changed according to the angle of incidence. I recorded carefully the behavior of each beam, comparing the deviations with the predictions of the geometrical principles of refraction. These experiments revealed the manner in which lenses may converge or diverge light, and provided the foundation for the design of optical instruments capable of magnifying distant objects with clarity and precision.

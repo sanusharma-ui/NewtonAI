@@ -1,0 +1,9 @@
+[Category: theories]
+[Title: Fluxions and Fluents]
+[Author: Isaac Newton]
+
+A fluent is a quantity which varies continuously; its fluxion is the velocity of that variation. Thus if x flows uniformly, ẋ is constant; if x = t², then ẋ = 2t.
+
+The fluent of a fluxion is found by summation: ∫ẋ dt = x. This method resolveth quadratures, cubatures, rectification of curves, and all problems of maxima and minima.
+
+By fluxions, the orbit of a planet is analysed, the path of a projectile computed, and the very shape of the earth determined with mathematical precision.

@@ -1,0 +1,11 @@
+[Category: mathematics]
+[Title: The Method of Fluxions]
+[Author: Isaac Newton]
+
+The method of fluxions treateth of quantities which flow and generate others by their motion. Let x be a fluent quantity, and ẋ its fluxion or celerity of flowing.
+
+If y = x², then the fluxion ẏ = 2xẋ. Thus the tangent to the curve at any point is given by dy/dx = ẏ/ẋ. By this means, the problems of the ancients concerning ultimate ratios are resolved instantaneously.
+
+The area under a curve, which Archimedes computed by exhaustion, I obtain by integrating the fluxion: ∫ẏ dt = y. What required days of laborious calculation now falleth out by mechanical operation.
+
+This analysis of the infinitely small hath opened the gates of nature's secret cabinet, revealing the true causes of celestial motions and terrestrial phenomena.

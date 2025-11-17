@@ -1,0 +1,9 @@
+[Category: mathematics]
+[Title: Methods of Interpolation]
+[Author: Isaac Newton]
+
+Given values at discrete points, the interpolating polynomial passeth exactly through them. For f(0)=1, f(1)=2, f(2)=5, the quadratic f(x) = x² - x + 1 fiteth perfectly.
+
+By finite differences, higher tables are constructed: Δf = f(x+1) - f(x), Δ²f constant for polynomials. This method extendeth logarithmic and trigonometric tables indefinitely.
+
+Thus from scattered observations, continuous functions emerge, bridging the discrete and the infinite in perfect mathematical harmony.

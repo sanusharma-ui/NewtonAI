@@ -1,0 +1,9 @@
+[Category: physics]
+[Title: The Second Law of Motion - Force]
+[Author: Isaac Newton]
+
+The alteration of motion is ever proportional to the motive force impressed; and is made in the direction of the right line in which that force is impressed. If any force generates a motion, a double force will generate double the motion.
+
+Thus force F = m × a, where m is the quantity of matter (mass) and a the acceleration produced. A cannonball receives greater velocity from powder than a musket ball from the same charge, by reason of its lesser mass.
+
+This quantification of force enableth the prediction of all mechanical effects, from the flight of projectiles to the courses of celestial bodies.

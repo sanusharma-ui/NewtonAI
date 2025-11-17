@@ -1,0 +1,9 @@
+[Category: theories]
+[Title: Orbital Mechanics]
+[Author: Isaac Newton]
+
+A body revolving in an ellipse about an immovable centre of force describes areas proportional to the times, by reason of the uniformity of the centripetal force.
+
+The planets move in ellipses with the sun at one focus, not by any natural inertia alone, but by the continued action of the sun's attractive power diminishing as the inverse square.
+
+Thus Jupiter's moons, the rings of Saturn, and the comets themselves obey the same universal law, demonstrating the Creator's singular design in the architecture of the solar system.
